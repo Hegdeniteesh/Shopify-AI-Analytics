@@ -7,4 +7,4 @@ def process_question(store_id, question):
     intent = detect_intent(question)
     query = build_query(intent)
     data = fetch_data(store_id, query)
-    return explain_result(data, intent)g
+    return explain_result(data, intent)
